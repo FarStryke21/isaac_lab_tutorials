@@ -1,0 +1,5 @@
+*.pt
+scripts/logs/
+scripts/outputs/
+__pycache__/
+*.pyc
